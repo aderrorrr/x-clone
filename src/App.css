@@ -1,0 +1,12 @@
+body { margin: 0; background: #fff; color: #0f1419; font-family: sans-serif; }
+.layout { display: flex; justify-content: center; min-height: 100vh; }
+nav { display: flex; flex-direction: column; gap: 16px; width: 200px; padding: 16px; }
+main { width: 400px; border-inline: 1px solid #eff3f4; padding: 0 16px; }
+aside { width: 300px; padding: 16px; }
+@media (max-width: 900px) { aside { display: none; } }
+.composer { border-bottom: 1px solid #eff3f4; padding-bottom: 12px; }
+.composer textarea { width: 100%; box-sizing: border-box; min-height: 60px; }
+.composer button { margin-left: 12px; background: #1d9bf0; color: #fff; border: none; border-radius: 20px; padding: 8px 16px; }
+.composer button:disabled { opacity: 0.5; }
+.login { max-width: 300px; margin: 80px auto; display: flex; flex-direction: column; gap: 12px; }
+.login input, .login button { padding: 10px; }
